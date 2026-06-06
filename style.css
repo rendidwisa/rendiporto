@@ -139,6 +139,148 @@ nav {
     padding: 0 24px;
 }
 
+/* Container Utama */
+.grid-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    font-family: 'Inter', Courier, monospace; 
+}
+
+.section-label {
+    color: #00ff66; 
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: #ffffff;
+    margin-bottom: 2rem;
+}
+
+/* Grid System untuk Cards */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Base Card Style */
+.tool-card {
+    background: #121212;
+    border: 1px solid #2d2d2d;
+    border-radius: 8px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hover Effect untuk Project Aktif */
+.tool-card:not(.project-private):hover {
+    border-color: #00ff66;
+    box-shadow: 0 4px 20px rgba(0, 255, 102, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Header di dalam Card */
+.tool-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.tool-icon {
+    font-size: 1.25rem;
+}
+
+.tool-name {
+    font-size: 1.25rem;
+    color: #fff;
+    margin: 0;
+    font-weight: 600;
+}
+
+/* Badges Status */
+.badge {
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-left: auto;
+}
+
+.badge-active {
+    background: rgba(0, 255, 102, 0.1);
+    color: #00ff66;
+    border: 1px solid #00ff66;
+}
+
+.badge-private {
+    background: rgba(255, 71, 71, 0.1);
+    color: #ff4747;
+    border: 1px solid #ff4747;
+}
+
+/* Deskripsi */
+.tool-desc {
+    color: #a0a0a0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+
+/* Tombol Aksi */
+.tool-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: #1a1a1a;
+    color: #fff;
+    text-decoration: none;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    border: 1px solid #333;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.tool-btn:hover {
+    background: #ffffff;
+    color: #000000;
+}
+
+/* Style Khusus Proyek Private/Confidential */
+.project-private {
+    background: #161616;
+    border-style: dashed;
+    opacity: 0.85;
+}
+
+.status-notice {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid #222;
+    padding: 0.75rem;
+    border-radius: 6px;
+    color: #888;
+    font-size: 0.85rem;
+}
+
+.lock-icon {
+    filter: grayscale(1);
+}
+
 /* Kolom kiri dan kanan */
 .grid-left {
     grid-column: 1 / 2;
