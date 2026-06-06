@@ -55,7 +55,7 @@ body {
 .container {
     position: relative;
     z-index: 1;
-    max-width: 860px;
+    max-width: 900px;
     margin: 0 auto;
     padding: 0 24px;
 }
@@ -72,7 +72,7 @@ nav {
 }
 
 .nav-inner {
-    max-width: 860px;
+    max-width: 900px;
     margin: 0 auto;
     display: flex;
     align-items: center;
@@ -127,10 +127,56 @@ nav {
     color: var(--accent) !important;
 }
 
-section {
-    padding: 70px 0;
+/* Clearfix after zigzag sections */
+/* Ganti container biasa dengan grid container */
+.container.grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px 80px;      /* baris: 60px, kolom: 80px */
+    align-items: start;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 24px;
 }
 
+/* Kolom kiri dan kanan */
+.grid-left {
+    grid-column: 1 / 2;
+}
+
+.grid-right {
+    grid-column: 2 / 3;
+}
+
+/* Elemen full-width (menempati kedua kolom) */
+.grid-full {
+    grid-column: 1 / -1;
+}
+
+/* Menghilangkan margin bawaan section agar grid yang mengatur jarak */
+section, .highlight-box, .tool-link {
+    margin: 0;
+}
+
+/* Penyesuaian padding section */
+section {
+    padding: 0; /* grid gap sudah memberi jarak */
+}
+
+/* Responsive: tumpuk jadi satu kolom */
+@media (max-width: 768px) {
+    .container.grid-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .grid-left,
+    .grid-right,
+    .grid-full {
+        grid-column: auto;
+    }
+}
+
+/* ========== SECTION STYLING ========== */
 .section-label {
     font-family: var(--font-mono);
     font-size: 0.75rem;
@@ -142,19 +188,15 @@ section {
 }
 
 .section-title {
-    font-size: 1.9rem;
+    font-size: 1.6rem;
     font-weight: 700;
     letter-spacing: -0.6px;
     color: #e8e8f0;
-    margin-bottom: 32px;
+    margin-bottom: 20px;
     line-height: 1.25;
 }
 
-.hero {
-    padding-top: 80px;
-    padding-bottom: 50px;
-}
-
+/* ========== HERO ========== */
 .hero-badge {
     display: inline-block;
     font-family: var(--font-mono);
@@ -169,8 +211,8 @@ section {
     background: rgba(45, 212, 191, 0.04);
 }
 
-.hero h1 {
-    font-size: clamp(2.4rem, 5vw, 3.2rem);
+.hero h1, #home h1 {
+    font-size: clamp(2rem, 5vw, 2.8rem);
     font-weight: 800;
     letter-spacing: -1.2px;
     color: #f0f0f8;
@@ -178,22 +220,22 @@ section {
     margin-bottom: 12px;
 }
 
-.hero h1 span {
+.hero h1 span, #home h1 span {
     color: var(--accent);
 }
 
-.hero-sub {
-    font-size: 1.05rem;
+.hero-sub, #home .hero-sub {
+    font-size: 0.95rem;
     color: var(--text-muted);
-    max-width: 520px;
-    margin-bottom: 28px;
+    margin-bottom: 24px;
     font-weight: 400;
+    line-height: 1.7;
 }
 
-.hero-tags {
+.hero-tags, #home .hero-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 8px;
 }
 
 .tag {
@@ -215,15 +257,16 @@ section {
     font-weight: 500;
 }
 
+/* ========== EDUCATION CARDS ========== */
 .edu-card {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 22px 26px;
-    margin-bottom: 14px;
+    padding: 18px 20px;
+    margin-bottom: 12px;
     display: flex;
     align-items: flex-start;
-    gap: 18px;
+    gap: 14px;
     transition: border-color var(--transition), box-shadow var(--transition);
 }
 
@@ -233,8 +276,8 @@ section {
 }
 
 .edu-icon {
-    width: 40px;
-    height: 40px;
+    width: 38px;
+    height: 38px;
     border-radius: var(--radius-sm);
     background: var(--surface-2);
     display: flex;
@@ -246,14 +289,13 @@ section {
 }
 
 .edu-info h3 {
-    font-size: 1rem;
+    font-size: 0.95rem;
     font-weight: 600;
     color: #e0e0ea;
-    letter-spacing: -0.2px;
 }
 
 .edu-info .edu-major {
-    font-size: 0.85rem;
+    font-size: 0.83rem;
     color: var(--accent);
     font-weight: 500;
     margin: 2px 0;
@@ -262,11 +304,11 @@ section {
 .edu-status {
     display: inline-block;
     font-family: var(--font-mono);
-    font-size: 0.7rem;
+    font-size: 0.68rem;
     letter-spacing: 0.4px;
     padding: 3px 10px;
     border-radius: 12px;
-    margin-top: 6px;
+    margin-top: 4px;
     font-weight: 500;
 }
 
@@ -282,17 +324,18 @@ section {
     border: 1px solid rgba(250, 204, 21, 0.2);
 }
 
+/* ========== SKILLS GRID ========== */
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: 14px;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
 }
 
 .skill-card {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 20px 22px;
+    padding: 16px 18px;
     transition: all var(--transition);
     position: relative;
     overflow: hidden;
@@ -321,16 +364,16 @@ section {
 
 .skill-card h4 {
     font-family: var(--font-mono);
-    font-size: 0.8rem;
+    font-size: 0.76rem;
     letter-spacing: 0.6px;
     text-transform: uppercase;
     color: var(--accent);
-    margin-bottom: 10px;
+    margin-bottom: 8px;
     font-weight: 500;
 }
 
 .skill-card .skill-items {
-    font-size: 0.88rem;
+    font-size: 0.8rem;
     color: #c0c0cc;
     line-height: 1.7;
 }
@@ -338,10 +381,10 @@ section {
 .skill-card .skill-items span {
     display: inline-block;
     background: var(--surface-2);
-    padding: 3px 10px;
+    padding: 3px 8px;
     border-radius: 4px;
     margin: 2px 4px 2px 0;
-    font-size: 0.78rem;
+    font-size: 0.73rem;
     border: 1px solid var(--border);
     transition: all var(--transition);
 }
@@ -351,14 +394,14 @@ section {
     color: #e8e8f0;
 }
 
+/* ========== HIGHLIGHT BOX ========== */
 .highlight-box {
     background: var(--surface);
     border: 1px solid rgba(248, 113, 113, 0.25);
     border-radius: var(--radius);
     padding: 24px 28px;
-    margin-top: 20px;
-    position: relative;
     background: linear-gradient(135deg, rgba(248, 113, 113, 0.04) 0%, var(--surface) 40%);
+    margin: 0;
 }
 
 .highlight-box h4 {
@@ -376,12 +419,65 @@ section {
     line-height: 1.6;
 }
 
+/* ========== TOOL LINK ========== */
+.tool-link {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.tool-link:hover {
+    border-color: #2a2a3a;
+}
+
+.tool-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    background: rgba(45, 212, 191, 0.06);
+    border: 1px solid rgba(45, 212, 191, 0.2);
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.tool-btn:hover {
+    background: rgba(45, 212, 191, 0.12);
+    border-color: var(--accent);
+}
+
+.tool-icon {
+    font-size: 0.8rem;
+}
+
+.tool-desc {
+    margin-top: 10px;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+    font-family: var(--font-sans);
+}
+
+/* ========== CONTACT SECTION ========== */
+#contact {
+    padding: 0;
+}
+
+/* ========== FOOTER ========== */
 footer {
     border-top: 1px solid var(--border);
     padding: 36px 0;
     text-align: center;
     color: var(--text-muted);
     font-size: 0.82rem;
+    clear: both;
 }
 
 footer .contact-line {
@@ -392,48 +488,7 @@ footer .contact-line {
     margin-bottom: 4px;
 }
 
-footer .contact-line a {
-    color: var(--accent);
-    text-decoration: none;
-    transition: color var(--transition);
-}
-
-footer .contact-line a:hover {
-    color: #5eead4;
-}
-
-@media (max-width: 640px) {
-    .nav-links {
-        gap: 14px;
-    }
-    .nav-links a {
-        font-size: 0.76rem;
-    }
-    .nav-cta {
-        padding: 5px 12px;
-        font-size: 0.7rem !important;
-    }
-    .hero h1 {
-        font-size: 1.9rem;
-    }
-    .section-title {
-        font-size: 1.5rem;
-    }
-    .skills-grid {
-        grid-template-columns: 1fr;
-    }
-    .edu-card {
-        flex-direction: column;
-        gap: 10px;
-    }
-    section {
-        padding: 44px 0;
-    }
-    .hero {
-        padding-top: 50px;
-    }
-}
-
+/* ========== ANIMATIONS ========== */
 @keyframes fadeUp {
     from { opacity: 0; transform: translateY(18px); }
     to { opacity: 1; transform: translateY(0); }
@@ -446,3 +501,45 @@ footer .contact-line a:hover {
 .delay-1 { animation-delay: 0.1s; opacity: 0; }
 .delay-2 { animation-delay: 0.2s; opacity: 0; }
 .delay-3 { animation-delay: 0.3s; opacity: 0; }
+
+/* Reveal untuk elemen yang muncul saat scroll */
+.reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .zigzag {
+        max-width: 100%;
+        float: none;
+        margin: 40px 0;
+    }
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero h1, #home h1 {
+        font-size: 1.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 16px;
+    }
+    .nav-links {
+        gap: 12px;
+    }
+    .nav-links a {
+        font-size: 0.74rem;
+    }
+    .section-title {
+        font-size: 1.4rem;
+    }
+}

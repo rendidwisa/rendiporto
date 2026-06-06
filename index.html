@@ -24,113 +24,128 @@
         </div>
     </nav>
 
-    <div class="container">
-        <section class="hero" id="home">
-            <div class="hero-badge animate-in">Information Technology</div>
-            <h1 class="animate-in delay-1">Rendi <span>Dwi S.</span></h1>
-            <p class="hero-sub animate-in delay-2">
-                Cybersecurity specialist focused on Red Team operations, penetration testing,
-                and network security. I build hardened systems and break them to make them stronger.
-            </p>
-            <div class="hero-tags animate-in delay-3">
-                <span class="tag highlight">Red Team</span>
-                <span class="tag">Pentesting</span>
-                <span class="tag">Bug Bounty</span>
-                <span class="tag">Linux Server</span>
-                <span class="tag">Web Development</span>
-            </div>
-        </section>
+<div class="container grid-layout">
+    <!-- KIRI: Hero -->
+    <section id="home" class="grid-left">
+        <div class="hero-badge animate-in">Information Technology</div>
+        <h1 class="animate-in delay-1">Rendi <span>Dwi S.</span></h1>
+        <p class="hero-sub animate-in delay-2">
+            Cybersecurity specialist focused on Red Team operations, penetration testing,
+            and network security. I build hardened systems and break them to make them stronger.
+        </p>
+        <div class="hero-tags animate-in delay-3">
+            <span class="tag highlight">Red Team</span>
+            <span class="tag">Pentesting</span>
+            <span class="tag">Bug Bounty</span>
+            <span class="tag">Linux Server</span>
+            <span class="tag">Web Development</span>
+        </div>
+    </section>
 
-        <section id="about">
-            <p class="section-label">// About</p>
-            <h2 class="section-title">Who I Am</h2>
-            <p style="max-width:620px;color:#b8b8c8;font-size:0.95rem;line-height:1.8;">
-                I am an Information Technology student at Politeknik Negeri Madiun with a deep passion
-                for <strong style="color:#e0e0ea;">cybersecurity</strong> and
-                <strong style="color:#e0e0ea;">computer networking</strong>. My primary focus is
-                <strong style="color:#f87171;">Red Team</strong> — simulating real‑world attacks to uncover
-                vulnerabilities before malicious actors do. On the development side, I build web applications
-                using Laravel, Next.js, and native PHP.
-            </p>
-        </section>
+    <!-- KANAN: About -->
+    <section id="about" class="grid-right">
+        <p class="section-label">// About</p>
+        <h2 class="section-title">Who I Am</h2>
+        <p style="color:#b8b8c8;font-size:0.95rem;line-height:1.8;">
+            I am an Information Technology student at Politeknik Negeri Madiun with a deep passion
+            for <strong style="color:#e0e0ea;">cybersecurity</strong> and
+            <strong style="color:#e0e0ea;">computer networking</strong>. My primary focus is
+            <strong style="color:#f87171;">Red Team</strong> — simulating real‑world attacks to uncover
+            vulnerabilities before malicious actors do. On the development side, I build web applications
+            using Laravel, Next.js, and native PHP.
+        </p>
+    </section>
 
-        <section id="education">
-            <p class="section-label">// Education</p>
-            <h2 class="section-title">Academic Background</h2>
-            <div class="edu-card">
-                <div class="edu-icon">&#127891;</div>
-                <div class="edu-info">
-                    <h3>SMA Negeri 1 Barat</h3>
-                    <p style="color:var(--text-muted);font-size:0.85rem;">High School</p>
-                    <span class="edu-status status-done">Completed</span>
-                </div>
+    <!-- KIRI: Education -->
+    <section id="education" class="grid-left">
+        <p class="section-label">// Education</p>
+        <h2 class="section-title">Academic Background</h2>
+        <div class="edu-card">
+            <div class="edu-icon">&#127891;</div>
+            <div class="edu-info">
+                <h3>SMA Negeri 1 Barat</h3>
+                <p style="color:var(--text-muted);font-size:0.85rem;">High School</p>
+                <span class="edu-status status-done">Completed</span>
             </div>
-            <div class="edu-card">
-                <div class="edu-icon">&#127979;</div>
-                <div class="edu-info">
-                    <h3>Politeknik Negeri Madiun</h3>
-                    <p class="edu-major">Information Technology</p>
-                    <p style="color:var(--text-muted);font-size:0.83rem;">Currently enrolled — graduating soon</p>
-                    <span class="edu-status status-ongoing">In Progress</span>
-                </div>
+        </div>
+        <div class="edu-card">
+            <div class="edu-icon">&#127979;</div>
+            <div class="edu-info">
+                <h3>Politeknik Negeri Madiun</h3>
+                <p class="edu-major">Information Technology</p>
+                <p style="color:var(--text-muted);font-size:0.83rem;">Currently enrolled — graduating soon</p>
+                <span class="edu-status status-ongoing">In Progress</span>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section id="skills">
-            <p class="section-label">// Skills & Expertise</p>
-            <h2 class="section-title">What I Work With</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <h4>Cybersecurity</h4>
-                    <div class="skill-items">
-                        <span>Pentesting</span><span>Bug Bounty</span><span>Red Team</span>
-                        <span>Network Security</span><span>Vulnerability Assessment</span>
-                    </div>
-                </div>
-                <div class="skill-card">
-                    <h4>Server & OS</h4>
-                    <div class="skill-items">
-                        <span>Ubuntu</span><span>Debian</span><span>Linux Command</span>
-                        <span>Server Administration</span><span>SSH Hardening</span>
-                    </div>
-                </div>
-                <div class="skill-card">
-                    <h4>Programming</h4>
-                    <div class="skill-items">
-                        <span>Python</span><span>Go</span><span>PHP</span>
-                        <span>JavaScript</span><span>TypeScript</span>
-                    </div>
-                </div>
-                <div class="skill-card">
-                    <h4>Web Development</h4>
-                    <div class="skill-items">
-                        <span>Laravel</span><span>Next.js</span><span>PHP Native</span>
-                        <span>REST API</span><span>MySQL</span>
-                    </div>
+    <!-- KANAN: Skills -->
+    <section id="skills" class="grid-right">
+        <p class="section-label">// Skills & Expertise</p>
+        <h2 class="section-title">What I Work With</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h4>Cybersecurity</h4>
+                <div class="skill-items">
+                    <span>Pentesting</span><span>Bug Bounty</span><span>Red Team</span>
+                    <span>Network Security</span><span>Vulnerability Assessment</span>
                 </div>
             </div>
-            <div class="highlight-box">
-                <h4>Primary Focus</h4>
-                <p>
-                    Deeply specialized in <strong>Cyber</strong> and <strong>Network</strong> security,
-                    specifically <strong style="color:#f87171;">Red Team</strong> —
-                    offensive security, adversary simulation, and exploiting weaknesses to fortify system defenses.
-                </p>
+            <div class="skill-card">
+                <h4>Server & OS</h4>
+                <div class="skill-items">
+                    <span>Ubuntu</span><span>Debian</span><span>Linux Command</span>
+                    <span>Server Administration</span><span>SSH Hardening</span>
+                </div>
             </div>
-        </section>
+            <div class="skill-card">
+                <h4>Programming</h4>
+                <div class="skill-items">
+                    <span>Python</span><span>Go</span><span>PHP</span>
+                    <span>JavaScript</span><span>TypeScript</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h4>Web Development</h4>
+                <div class="skill-items">
+                    <span>Laravel</span><span>Next.js</span><span>PHP Native</span>
+                    <span>REST API</span><span>MySQL</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <section id="contact">
-            <p class="section-label">// Contact</p>
-            <h2 class="section-title">Get In Touch</h2>
-            <p style="color:#b0b0c0;font-size:0.93rem;max-width:500px;line-height:1.7;">
-                Open to collaboration, freelance projects, or discussions around cybersecurity and web development.
-                Feel free to reach out.
-            </p>
-            <p style="margin-top:18px;font-family:var(--font-mono);font-size:0.85rem;color:var(--text-muted);">
-                Email: <a href="mailto:rdwi14179@gmail.com" style="color:var(--accent);text-decoration:none;">rdwi14179@gmail.com</a>
-            </p>
-        </section>
+    <!-- FULL WIDTH: Primary Focus -->
+    <div class="highlight-box grid-full reveal">
+        <h4>Primary Focus</h4>
+        <p>
+            Deeply specialized in <strong>Cyber</strong> and <strong>Network</strong> security,
+            specifically <strong style="color:#f87171;">Red Team</strong> —
+            offensive security, adversary simulation, and exploiting weaknesses to fortify system defenses.
+        </p>
     </div>
+
+    <!-- FULL WIDTH: SubReaper Tool -->
+    <div class="tool-link grid-full reveal">
+        <a href="https://www.subreaper.my.id/" target="_blank" rel="noopener noreferrer" class="tool-btn">
+            <span class="tool-icon">&#128279;</span> SubReaper
+        </a>
+        <p class="tool-desc">Bug bounty tool — subdomain takeover & DNS misconfiguration scanner</p>
+    </div>
+
+    <!-- FULL WIDTH: Contact -->
+    <section id="contact" class="grid-full reveal">
+        <p class="section-label">// Contact</p>
+        <h2 class="section-title">Get In Touch</h2>
+        <p style="color:#b0b0c0;font-size:0.93rem;max-width:500px;line-height:1.7;">
+            Open to collaboration, freelance projects, or discussions around cybersecurity and web development.
+            Feel free to reach out.
+        </p>
+        <p style="margin-top:18px;font-family:var(--font-mono);font-size:0.85rem;color:var(--text-muted);">
+            Email: <a href="mailto:rdwi14179@gmail.com" style="color:var(--accent);text-decoration:none;">rdwi14179@gmail.com</a>
+        </p>
+    </section>
+</div>
 
     <footer>
         <div class="container">
