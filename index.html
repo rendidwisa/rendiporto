@@ -3,11 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rendi Dwi S. — Cybersecurity & Red Team</title>
+    <title>Rendi Dwi S. — Network Engineer (NOC) & Cybersecurity</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+
+    <!-- Style tambahan untuk elemen baru (style.css tidak perlu diubah) -->
+    <style>
+        .hero-role {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin: 4px 0 18px;
+            font-family: var(--font-mono, 'JetBrains Mono', monospace);
+            font-size: 0.95rem;
+            font-weight: 600;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent, #38bdf8);
+        }
+        .hero-role::before {
+            content: "";
+            width: 28px;
+            height: 2px;
+            background: var(--accent, #38bdf8);
+            display: inline-block;
+        }
+        .hero-role .sep { color: #5a5a6e; letter-spacing: 0; }
+        .hero-role .alt { color: #f87171; }
+        .exp-list { display: grid; gap: 14px; margin-top: 8px; }
+        @media (min-width: 768px) {
+            .exp-list { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
 </head>
 <body>
     <div class="bg-grid"></div>
@@ -19,6 +48,7 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#tools">Tools</a></li>
                 <li><a href="#contact" class="nav-cta">Contact</a></li>
             </ul>
@@ -30,11 +60,17 @@
     <section id="home" class="grid-left">
         <div class="hero-badge animate-in">Information Technology</div>
         <h1 class="animate-in delay-1">Rendi <span>Dwi S.</span></h1>
+        <div class="hero-role animate-in delay-1">
+            Network Engineer <span class="sep">/</span> <span class="alt">Ethical Hacker</span>
+        </div>
         <p class="hero-sub animate-in delay-2">
-            Cybersecurity specialist focused on Red Team operations, penetration testing,
-            and network security. I build hardened systems and break them to make them stronger.
+            Network Engineer (NOC) with a strong offensive security background. I keep networks
+            running around the clock, and as an ethical hacker I test them the way real attackers would
+            &mdash; through Red Team operations, penetration testing, and bug bounty.
         </p>
         <div class="hero-tags animate-in delay-3">
+            <span class="tag highlight">Network Engineer</span>
+            <span class="tag highlight">Ethical Hacking</span>
             <span class="tag highlight">Red Team</span>
             <span class="tag">Pentesting</span>
             <span class="tag">Bug Bounty</span>
@@ -48,12 +84,13 @@
         <p class="section-label">// About</p>
         <h2 class="section-title">Who I Am</h2>
         <p style="color:#b8b8c8;font-size:0.95rem;line-height:1.8;">
-            I am an Information Technology student at Politeknik Negeri Madiun with a deep passion
-            for <strong style="color:#e0e0ea;">cybersecurity</strong> and
-            <strong style="color:#e0e0ea;">computer networking</strong>. My primary focus is
-            <strong style="color:#f87171;">Red Team</strong> — simulating real‑world attacks to uncover
-            vulnerabilities before malicious actors do. On the development side, I build web applications
-            using Laravel, Next.js, and native PHP.
+            I am a graduate of Information Technology (D3) from Politeknik Negeri Madiun, currently working as a
+            <strong style="color:#e0e0ea;">Network Engineer in a Network Operations Center (NOC)</strong> &mdash;
+            monitoring, troubleshooting, and keeping network services stable. Alongside my daily work,
+            I am deeply passionate about <strong style="color:#e0e0ea;">cybersecurity</strong> and
+            <strong style="color:#f87171;">ethical hacking</strong>, with <strong style="color:#f87171;">Red Team</strong>
+            as my main focus &mdash; simulating real&#8209;world attacks to uncover vulnerabilities before malicious
+            actors do. On the development side, I build web applications using Laravel, Next.js, and native PHP.
         </p>
     </section>
 
@@ -73,9 +110,17 @@
             <div class="edu-icon">&#127979;</div>
             <div class="edu-info">
                 <h3>Politeknik Negeri Madiun</h3>
-                <p class="edu-major">Information Technology</p>
-                <p style="color:var(--text-muted);font-size:0.83rem;">Currently enrolled — graduating soon</p>
-                <span class="edu-status status-ongoing">In Progress</span>
+                <p class="edu-major">D3 Information Technology</p>
+                <p style="color:var(--text-muted);font-size:0.83rem;">Graduated</p>
+                <span class="edu-status status-done">Completed</span>
+            </div>
+        </div>
+        <div class="edu-card">
+            <div class="edu-icon">&#127894;</div>
+            <div class="edu-info">
+                <h3>BNSP Certification</h3>
+                <p class="edu-major">Junior Network Administrator</p>
+                <span class="edu-status status-done">Certified</span>
             </div>
         </div>
     </section>
@@ -86,10 +131,17 @@
         <h2 class="section-title">What I Work With</h2>
         <div class="skills-grid">
             <div class="skill-card">
+                <h4>Network Engineering</h4>
+                <div class="skill-items">
+                    <span>NOC Operations</span><span>Network Monitoring</span><span>Troubleshooting</span>
+                    <span>Network Administration</span><span>Incident Handling</span>
+                </div>
+            </div>
+            <div class="skill-card">
                 <h4>Cybersecurity</h4>
                 <div class="skill-items">
-                    <span>Pentesting</span><span>Bug Bounty</span><span>Red Team</span>
-                    <span>Network Security</span><span>Vulnerability Assessment</span>
+                    <span>Ethical Hacking</span><span>Pentesting</span><span>Bug Bounty</span>
+                    <span>Red Team</span><span>Network Security</span><span>Vulnerability Assessment</span>
                 </div>
             </div>
             <div class="skill-card">
@@ -116,21 +168,52 @@
         </div>
     </section>
 
+    <!-- FULL WIDTH: Experience -->
+    <section id="experience" class="grid-full reveal">
+        <p class="section-label">// Experience</p>
+        <h2 class="section-title">Work Experience</h2>
+        <div class="exp-list">
+            <div class="edu-card">
+                <div class="edu-icon">&#128225;</div>
+                <div class="edu-info">
+                    <h3>Network Engineer &mdash; NOC</h3>
+                    <p class="edu-major">Network Operations Center</p>
+                    <p style="color:var(--text-muted);font-size:0.83rem;">
+                        Monitoring and troubleshooting network services to keep uptime and service quality stable.
+                    </p>
+                    <span class="edu-status status-ongoing">Current</span>
+                </div>
+            </div>
+            <div class="edu-card">
+                <div class="edu-icon">&#128188;</div>
+                <div class="edu-info">
+                    <h3>Internship</h3>
+                    <p class="edu-major">PT. Teknologi Server Indonesia</p>
+                    <p style="color:var(--text-muted);font-size:0.83rem;">
+                        Hands-on experience in network and server administration.
+                    </p>
+                    <span class="edu-status status-done">Completed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- FULL WIDTH: Primary Focus -->
     <div class="highlight-box grid-full reveal">
         <h4>Primary Focus</h4>
         <p>
-            Deeply specialized in <strong>Cyber</strong> and <strong>Network</strong> security,
-            specifically <strong style="color:#f87171;">Red Team</strong> —
-            offensive security, adversary simulation, and exploiting weaknesses to fortify system defenses.
+            <strong>Network Engineering</strong> by profession, <strong style="color:#f87171;">Ethical Hacking</strong>
+            and <strong style="color:#f87171;">Red Team</strong> by passion &mdash;
+            running reliable networks day to day, and applying offensive security, adversary simulation,
+            and exploit research to fortify system defenses.
         </p>
     </div>
 
-    <!-- FULL WIDTH: SubReaper Tool -->
+    <!-- FULL WIDTH: Tools -->
     <section id="tools" class="grid-container">
         <p class="section-label">// Tools & Frameworks</p>
         <h2 class="section-title">My Projects & Tools</h2>
-        
+
         <div class="tools-grid reveal">
             <!-- Card 1: SubReaper (Active) -->
             <article class="tool-card">
@@ -165,8 +248,8 @@
         <p class="section-label">// Contact</p>
         <h2 class="section-title">Get In Touch</h2>
         <p style="color:#b0b0c0;font-size:0.93rem;max-width:500px;line-height:1.7;">
-            Open to collaboration, freelance projects, or discussions around cybersecurity and web development.
-            Feel free to reach out.
+            Open to collaboration, freelance projects, or discussions around networking, cybersecurity,
+            and web development. Feel free to reach out.
         </p>
         <p style="margin-top:18px;font-family:var(--font-mono);font-size:0.85rem;color:var(--text-muted);">
             Email: <a href="mailto:rdwi14179@gmail.com" style="color:var(--accent);text-decoration:none;">rdwi14179@gmail.com</a>
@@ -180,7 +263,7 @@
                 &copy; <span id="year"></span> Rendi Dwi S. &mdash; Built with simplicity in mind.
             </p>
             <p style="color:#5a5a6e;font-size:0.7rem;margin-top:4px;">
-                Cybersecurity &bull; Red Team &bull; Information Technology
+                Network Engineer &bull; Ethical Hacking &bull; Red Team &bull; Information Technology
             </p>
         </div>
     </footer>
